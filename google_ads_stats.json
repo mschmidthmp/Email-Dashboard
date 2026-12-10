@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:23:25.907Z",
+  "generatedAt": "2026-12-10T17:37:09.238Z",
   "generatedBy": "claude-scheduled-supermetrics-mcp",
   "source": "Google Ads via Supermetrics (ds_id AW)",
   "account": {
@@ -11,12 +11,12 @@
     "ytd": {
       "label": "2026 YTD",
       "startDate": "2026-01-01",
-      "endDate": "2026-12-09"
+      "endDate": "2026-12-10"
     },
     "last30": {
       "label": "Last 30 Days",
-      "startDate": "2026-11-09",
-      "endDate": "2026-12-09"
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-10"
     }
   },
   "portfolio": {
@@ -33,16 +33,16 @@
       "convRate": 5.23
     },
     "last30": {
-      "impressions": 448,
-      "clicks": 119,
-      "conversions": 6,
+      "impressions": 61,
+      "clicks": 12,
+      "conversions": 5,
       "conversionValue": 0,
-      "cost": 108.15,
-      "ctr": 26.56,
-      "cpc": 0.91,
+      "cost": 23.62,
+      "ctr": 19.67,
+      "cpc": 1.97,
       "roas": 0,
-      "cpa": 18.03,
-      "convRate": 5.04
+      "cpa": 4.72,
+      "convRate": 41.67
     }
   },
   "portfolioAllPsych": {
@@ -59,16 +59,16 @@
       "convRate": 4.47
     },
     "last30": {
-      "impressions": 448,
-      "clicks": 119,
-      "conversions": 6,
+      "impressions": 61,
+      "clicks": 12,
+      "conversions": 5,
       "conversionValue": 0,
-      "cost": 108.15,
-      "ctr": 26.56,
-      "cpc": 0.91,
+      "cost": 23.62,
+      "ctr": 19.67,
+      "cpc": 1.97,
       "roas": 0,
-      "cpa": 18.03,
-      "convRate": 5.04
+      "cpa": 4.72,
+      "convRate": 41.67
     }
   },
   "brands": {
@@ -507,84 +507,40 @@
         "campaignId": "522147924558",
         "campaigns": [
           {
-            "name": "Brand",
-            "impressions": 21,
-            "clicks": 6,
-            "ctr": 28.57,
-            "cpc": 3.42,
-            "conversions": 1,
-            "conversionValue": 0,
-            "cost": 20.53,
-            "roas": 0,
-            "valueTracking": "MISSING"
-          },
-          {
             "name": "Broad",
-            "impressions": 62,
-            "clicks": 9,
-            "ctr": 14.52,
+            "impressions": 44,
+            "clicks": 8,
+            "ctr": 18.18,
             "cpc": 1.59,
             "conversions": 5,
             "conversionValue": 0,
-            "cost": 14.31,
+            "cost": 12.76,
             "roas": 0,
             "valueTracking": "MISSING"
-          }
-        ],
-        "impressions": 83,
-        "clicks": 15,
-        "conversions": 6,
-        "conversionValue": 0,
-        "cost": 34.84,
-        "ctr": 18.07,
-        "cpc": 2.32,
-        "roas": 0,
-        "cpa": 5.81,
-        "convRate": 40
-      },
-      "PCCP": {
-        "code": "PCCP",
-        "label": "Psych Congress Clinical Pearls",
-        "hubspotCode": "PCCP_26",
-        "color": "#166534",
-        "bg": "#dcfce7",
-        "campaignId": "518157066350",
-        "campaigns": [
-          {
-            "name": "Broad",
-            "impressions": 190,
-            "clicks": 36,
-            "ctr": 18.95,
-            "cpc": 1.42,
-            "conversions": 0,
-            "conversionValue": 0,
-            "cost": 51.13,
-            "roas": 0,
-            "valueTracking": "OK"
           },
           {
             "name": "Brand",
-            "impressions": 175,
-            "clicks": 68,
-            "ctr": 38.86,
-            "cpc": 0.33,
+            "impressions": 17,
+            "clicks": 4,
+            "ctr": 23.53,
+            "cpc": 2.72,
             "conversions": 0,
             "conversionValue": 0,
-            "cost": 22.18,
+            "cost": 10.86,
             "roas": 0,
             "valueTracking": "OK"
           }
         ],
-        "impressions": 365,
-        "clicks": 104,
-        "conversions": 0,
+        "impressions": 61,
+        "clicks": 12,
+        "conversions": 5,
         "conversionValue": 0,
-        "cost": 73.31,
-        "ctr": 28.49,
-        "cpc": 0.7,
+        "cost": 23.62,
+        "ctr": 19.67,
+        "cpc": 1.97,
         "roas": 0,
-        "cpa": 0,
-        "convRate": 0
+        "cpa": 4.72,
+        "convRate": 41.67
       },
       "USPC": {
         "code": "USPC",
@@ -661,6 +617,25 @@
         "cpa": 0,
         "convRate": 0,
         "alert": "ZERO Google Ads presence. No active campaign found for PA Institute 2026."
+      },
+      "PCCP": {
+        "code": "PCCP",
+        "label": "Psych Congress Clinical Pearls",
+        "hubspotCode": "PCCP_26",
+        "color": "#166534",
+        "bg": "#dcfce7",
+        "campaigns": [],
+        "impressions": 0,
+        "clicks": 0,
+        "conversions": 0,
+        "conversionValue": 0,
+        "cost": 0,
+        "ctr": 0,
+        "cpc": 0,
+        "roas": 0,
+        "cpa": 0,
+        "convRate": 0,
+        "alert": "ZERO Google Ads presence. No active campaign found for Psych Congress Clinical Pearls."
       },
       "PUPC": {
         "code": "PUPC",
