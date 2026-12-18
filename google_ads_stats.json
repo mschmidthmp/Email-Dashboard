@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T17:37:09.238Z",
+  "generatedAt": "2026-12-18T16:58:03.314Z",
   "generatedBy": "claude-scheduled-supermetrics-mcp",
   "source": "Google Ads via Supermetrics (ds_id AW)",
   "account": {
@@ -11,12 +11,12 @@
     "ytd": {
       "label": "2026 YTD",
       "startDate": "2026-01-01",
-      "endDate": "2026-12-10"
+      "endDate": "2026-12-18"
     },
     "last30": {
       "label": "Last 30 Days",
-      "startDate": "2026-11-10",
-      "endDate": "2026-12-10"
+      "startDate": "2026-11-18",
+      "endDate": "2026-12-18"
     }
   },
   "portfolio": {
@@ -33,16 +33,16 @@
       "convRate": 5.23
     },
     "last30": {
-      "impressions": 61,
-      "clicks": 12,
-      "conversions": 5,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
       "conversionValue": 0,
-      "cost": 23.62,
-      "ctr": 19.67,
-      "cpc": 1.97,
+      "cost": 0,
+      "ctr": 0,
+      "cpc": 0,
       "roas": 0,
-      "cpa": 4.72,
-      "convRate": 41.67
+      "cpa": 0,
+      "convRate": 0
     }
   },
   "portfolioAllPsych": {
@@ -59,16 +59,16 @@
       "convRate": 4.47
     },
     "last30": {
-      "impressions": 61,
-      "clicks": 12,
-      "conversions": 5,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
       "conversionValue": 0,
-      "cost": 23.62,
-      "ctr": 19.67,
-      "cpc": 1.97,
+      "cost": 0,
+      "ctr": 0,
+      "cpc": 0,
       "roas": 0,
-      "cpa": 4.72,
-      "convRate": 41.67
+      "cpa": 0,
+      "convRate": 0
     }
   },
   "brands": {
@@ -498,50 +498,6 @@
       }
     },
     "last30": {
-      "PCR": {
-        "code": "PCR",
-        "label": "Psych Congress Regionals",
-        "hubspotCode": "PCR 2026",
-        "color": "#9d174d",
-        "bg": "#fce7f3",
-        "campaignId": "522147924558",
-        "campaigns": [
-          {
-            "name": "Broad",
-            "impressions": 44,
-            "clicks": 8,
-            "ctr": 18.18,
-            "cpc": 1.59,
-            "conversions": 5,
-            "conversionValue": 0,
-            "cost": 12.76,
-            "roas": 0,
-            "valueTracking": "MISSING"
-          },
-          {
-            "name": "Brand",
-            "impressions": 17,
-            "clicks": 4,
-            "ctr": 23.53,
-            "cpc": 2.72,
-            "conversions": 0,
-            "conversionValue": 0,
-            "cost": 10.86,
-            "roas": 0,
-            "valueTracking": "OK"
-          }
-        ],
-        "impressions": 61,
-        "clicks": 12,
-        "conversions": 5,
-        "conversionValue": 0,
-        "cost": 23.62,
-        "ctr": 19.67,
-        "cpc": 1.97,
-        "roas": 0,
-        "cpa": 4.72,
-        "convRate": 41.67
-      },
       "USPC": {
         "code": "USPC",
         "label": "Psych Congress 2026",
@@ -617,6 +573,25 @@
         "cpa": 0,
         "convRate": 0,
         "alert": "ZERO Google Ads presence. No active campaign found for PA Institute 2026."
+      },
+      "PCR": {
+        "code": "PCR",
+        "label": "Psych Congress Regionals",
+        "hubspotCode": "PCR 2026",
+        "color": "#9d174d",
+        "bg": "#fce7f3",
+        "campaigns": [],
+        "impressions": 0,
+        "clicks": 0,
+        "conversions": 0,
+        "conversionValue": 0,
+        "cost": 0,
+        "ctr": 0,
+        "cpc": 0,
+        "roas": 0,
+        "cpa": 0,
+        "convRate": 0,
+        "alert": "ZERO Google Ads presence. No active campaign found for Psych Congress Regionals."
       },
       "PCCP": {
         "code": "PCCP",
