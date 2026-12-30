@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:58:03.314Z",
+  "generatedAt": "2026-12-30T14:36:24.253Z",
   "generatedBy": "claude-scheduled-supermetrics-mcp",
   "source": "Google Ads via Supermetrics (ds_id AW)",
   "account": {
@@ -11,12 +11,12 @@
     "ytd": {
       "label": "2026 YTD",
       "startDate": "2026-01-01",
-      "endDate": "2026-12-18"
+      "endDate": "2026-12-30"
     },
     "last30": {
       "label": "Last 30 Days",
-      "startDate": "2026-11-18",
-      "endDate": "2026-12-18"
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-30"
     }
   },
   "portfolio": {
